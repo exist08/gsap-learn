@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes AMG W14 S1 - Unleash Performance</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script defer src="script.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.registerPlugin(CustomEase);
+    </script>
+</head>
+<body>
+    <!-- Loading Indicator -->
+    <div id="loading">Loading 3D Model...</div>
+
+    <!-- 3D Canvas -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section class="hero section">
+        <div class="content">
+            <div class="badge">Mercedes-AMG Petronas F1 Team</div>
+            <h1 class="hero-title">
+                <span class="line">W14</span>
+                <span class="line">S1</span>
+            </h1>
+            <p class="hero-subtitle">The pinnacle of engineering excellence</p>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Speed Section -->
+    <section class="speed section">
+        <div class="content">
+            <div class="section-number">01</div>
+            <h2 class="section-title">
+                <span class="title-line">MAXIMUM</span>
+                <span class="title-line highlight">VELOCITY</span>
+            </h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-number">355</div>
+                    <div class="feature-label">KM/H TOP SPEED</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">2.5</div>
+                    <div class="feature-label">0-100 KM/H (SECONDS)</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">320</div>
+                    <div class="feature-label">KM/H IN DRS ZONES</div>
+                </div>
+            </div>
+            <p class="section-description">
+                Experience blistering acceleration with our advanced power unit, 
+                delivering unmatched speed on every straight.
+            </p>
+        </div>
+    </section>
+
+    <!-- Engine Section -->
+    <section class="engine section">
+        <div class="content">
+            <div class="section-number">02</div>
+            <h2 class="section-title">
+                <span class="title-line">HYBRID</span>
+                <span class="title-line highlight">POWER UNIT</span>
+            </h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-number">1000+</div>
+                    <div class="feature-label">COMBINED HP</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">1.6L</div>
+                    <div class="feature-label">V6 TURBO</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">15,000</div>
+                    <div class="feature-label">RPM</div>
+                </div>
+            </div>
+            <p class="section-description">
+                Mercedes-AMG M14 E Performance power unit combining a turbocharged 
+                internal combustion engine with sophisticated energy recovery systems.
+            </p>
+        </div>
+    </section>
+
+    <!-- Aerodynamics Section -->
+    <section class="aero section">
+        <div class="content">
+            <div class="section-number">03</div>
+            <h2 class="section-title">
+                <span class="title-line">ADVANCED</span>
+                <span class="title-line highlight">AERODYNAMICS</span>
+            </h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-number">5000</div>
+                    <div class="feature-label">KG DOWNFORCE</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">0.75</div>
+                    <div class="feature-label">DRAG COEFFICIENT</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">360°</div>
+                    <div class="feature-label">AIRFLOW OPTIMIZATION</div>
+                </div>
+            </div>
+            <p class="section-description">
+                Cutting-edge aerodynamic package featuring aggressive floor design, 
+                optimized front and rear wings for maximum downforce and minimal drag.
+            </p>
+        </div>
+    </section>
+
+    <!-- Tires Section -->
+    <section class="tires section">
+        <div class="content">
+            <div class="section-number">04</div>
+            <h2 class="section-title">
+                <span class="title-line">PIRELLI</span>
+                <span class="title-line highlight">RACING TIRES</span>
+            </h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-number">5</div>
+                    <div class="feature-label">COMPOUND TYPES</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">18"</div>
+                    <div class="feature-label">WHEEL DIAMETER</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">100°C</div>
+                    <div class="feature-label">OPTIMAL TEMP</div>
+                </div>
+            </div>
+            <p class="section-description">
+                From soft to hard compounds, precision-engineered for peak grip 
+                across varying track conditions and strategic race scenarios.
+            </p>
+        </div>
+    </section>
+
+    <!-- Dimensions Section -->
+    <section class="dimensions section">
+        <div class="content">
+            <div class="section-number">05</div>
+            <h2 class="section-title">
+                <span class="title-line">PRECISION</span>
+                <span class="title-line highlight">ENGINEERING</span>
+            </h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-number">798</div>
+                    <div class="feature-label">KG MINIMUM WEIGHT</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">5.5</div>
+                    <div class="feature-label">METERS LENGTH</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">950</div>
+                    <div class="feature-label">MM HEIGHT</div>
+                </div>
+            </div>
+            <p class="section-description">
+                Every millimeter matters. Precisely engineered dimensions that 
+                meet FIA regulations while maximizing performance potential.
+            </p>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology section">
+        <div class="content">
+            <div class="section-number">06</div>
+            <h2 class="section-title">
+                <span class="title-line">CUTTING-EDGE</span>
+                <span class="title-line highlight">TECHNOLOGY</span>
+            </h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-number">300+</div>
+                    <div class="feature-label">SENSORS</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">3TB</div>
+                    <div class="feature-label">DATA PER RACE</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">1000Hz</div>
+                    <div class="feature-label">DATA SAMPLING</div>
+                </div>
+            </div>
+            <p class="section-description">
+                Advanced telemetry systems providing real-time data analysis 
+                for strategic decision-making and performance optimization.
+            </p>
+        </div>
+    </section>
+
+    <!-- Final Section -->
+    <section class="final section">
+        <div class="content">
+            <h2 class="final-title">
+                <span class="line">ENGINEERED</span>
+                <span class="line">TO WIN</span>
+            </h2>
+            <p class="final-subtitle">Mercedes-AMG W14 S1 | 2023 Formula 1 Season</p>
+            <div class="stars-logo">★ ★ ★</div>
+        </div>
+    </section>
+</body>
+</html>
